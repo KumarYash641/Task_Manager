@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --ink: #1c2b2d;
+  --paper: #eef2ee;
+  --panel: #ffffff;
+  --moss: #35594f;
+  --moss-light: #6b9080;
+  --amber: #e0a75e;
+  --coral: #d1654f;
+  --line: #d8ded9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
